@@ -1,4 +1,4 @@
-import heroImage from "@/assets/portfolio-05.jpg";
+import heroImage from "@/assets/hero-facade-clean.jpg";
 
 const Hero = () => {
   return (
