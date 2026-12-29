@@ -31,7 +31,7 @@ const featured: Featured[] = [
     index: "Featured 01",
     name: "Villa Athénée",
     location: "São Paulo, Brazil",
-    category: "Contemporary Villa · Architecture & Interiors",
+    category: "Contemporary Villa · Interior Design",
     concept:
       "Conceived as a single horizontal gesture, the residence opens entirely toward the garden through a measured rhythm of glass and white volumes. Inside, oak millwork, travertine and warm linen are layered to soften the architecture — a calm, sunlit home shaped around an entertaining family that lives between the pool, the kitchen and the open living room.",
     images: [f01Main, f01a, f01b, f01c],
@@ -49,7 +49,7 @@ const featured: Featured[] = [
     index: "Featured 03",
     name: "Residence CJ",
     location: "São Paulo, Brazil",
-    category: "Private Residence · Interior Architecture",
+    category: "Private Residence · Interior Design",
     concept:
       "Floor-to-ceiling glazing dissolves the boundary between the pavilion and the garden, treating landscape as the principal material. Warm timber, soft light and a restrained neutral palette compose an interior built for unhurried hosting — a home where every threshold has been considered.",
     images: [f03Main, f03a],
@@ -92,7 +92,7 @@ const selected: Selected[] = [
   {
     name: "Atrium Residence",
     location: "São Paulo, Brazil",
-    category: "Interior Architecture",
+    category: "Interior Design",
     description:
       "A serene powder room ordered by warm stone, soft timber and a measured composition of light and surface.",
     image: sel4,
@@ -137,6 +137,7 @@ const FeaturedBlock = ({ p, i }: { p: Featured; i: number }) => {
         <h3 className="display-serif text-3xl md:text-4xl lg:text-5xl">{p.name}</h3>
         <p className="mt-3 text-sm text-muted-foreground">{p.location}</p>
         <p className="mt-1 text-sm text-muted-foreground italic">{p.category}</p>
+        <p className="eyebrow mt-3">Design by Debora Latorre</p>
         <span className="rule mt-8 mb-8" />
         <p className="text-foreground/80 font-light leading-relaxed text-[15px] md:text-[15.5px]">
           {p.concept}
@@ -162,6 +163,7 @@ const SelectedCard = ({ p }: { p: Selected }) => {
         <p className="eyebrow">{p.category}</p>
         <h4 className="font-serif text-xl md:text-2xl mt-2 leading-tight">{p.name}</h4>
         <p className="text-sm text-muted-foreground mt-1">{p.location}</p>
+        <p className="eyebrow mt-3">Design by Debora Latorre</p>
         <p
           className="mt-3 text-foreground/70 font-light leading-relaxed text-[14px]"
           dangerouslySetInnerHTML={{ __html: p.description }}

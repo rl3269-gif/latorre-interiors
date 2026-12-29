@@ -3,8 +3,8 @@ import { useReveal } from "@/hooks/use-reveal";
 const services = [
   {
     n: "I",
-    title: "Interior Architecture",
-    body: "Spatial planning, structural reconfiguration and architectural detailing — the underlying composition of a project, resolved with precision before any surface is selected.",
+    title: "Interior Design Consultation & Concept",
+    body: "Spatial composition, material direction and interior detailing — the underlying composition of a project, resolved with precision before any surface is selected.",
   },
   {
     n: "II",
@@ -41,8 +41,8 @@ const Services = () => {
             </h2>
           </div>
           <p className="lg:col-span-6 lg:col-start-7 text-foreground/75 font-light leading-relaxed text-[15px] md:text-base self-end">
-            We operate as a single point of accountability across architecture,
-            interiors and styling — engaged from feasibility through final
+            We operate as a single point of accountability across interiors,
+            furnishings and styling — engaged from feasibility through final
             install, with the same studio carrying the project end-to-end.
           </p>
         </div>

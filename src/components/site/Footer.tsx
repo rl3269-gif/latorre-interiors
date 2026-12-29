@@ -7,8 +7,7 @@ const Footer = () => {
             <p className="font-serif text-2xl tracking-[0.18em] uppercase text-warmWhite">Latorre</p>
             <p className="mt-3 text-sm tracking-[0.24em] uppercase text-warmWhite/60">Interiors LLC</p>
             <p className="mt-8 max-w-sm text-[14px] font-light leading-relaxed">
-              A boutique interior architecture and design firm based in the United
-              States, working on a limited number of residential and boutique
+              A boutique interior design firm based in Manhattan, New York, working on a limited number of residential and boutique
               commercial projects each year.
             </p>
           </div>
@@ -28,7 +27,7 @@ const Footer = () => {
                 studio@latorreinteriors.com
               </a>
             </p>
-            <p className="mt-2 text-[14px]">United States</p>
+            <p className="mt-2 text-[14px]">Manhattan, New York</p>
           </div>
         </div>
         <div className="mt-20 pt-8 border-t border-warmWhite/15 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
@@ -36,7 +35,7 @@ const Footer = () => {
             © {new Date().getFullYear()} Latorre Interiors LLC. All rights reserved.
           </p>
           <p className="text-[11px] tracking-[0.24em] uppercase text-warmWhite/50">
-            Interior Architecture &amp; Design
+            Interior Design
           </p>
         </div>
       </div>

@@ -5,7 +5,7 @@ const Hero = () => {
     <section id="top" className="relative h-[100svh] min-h-[640px] w-full overflow-hidden">
       <img
         src={heroImage}
-        alt="Latorre Interiors signature project — contemporary architectural facade at dusk"
+        alt="contemporary facade at dusk"
         className="absolute inset-0 h-full w-full object-cover"
         style={{ objectPosition: "center 60%" }}
         loading="eager"
@@ -15,9 +15,9 @@ const Hero = () => {
 
       <div className="relative z-10 h-full container-editorial flex flex-col justify-end pb-16 md:pb-24 text-accent">
         <div className="max-w-4xl">
-          <p className="eyebrow text-warmWhite/80 mb-6">Latorre Interiors LLC · United States</p>
+          <p className="eyebrow text-warmWhite/80 mb-6">Latorre Interiors LLC · Manhattan, New York</p>
           <h1 className="display-serif text-[44px] sm:text-6xl md:text-7xl lg:text-[88px] text-warmWhite">
-            Interior Architecture<br />&amp; Design
+            Interior Design
           </h1>
           <p className="mt-8 max-w-xl text-base md:text-lg text-warmWhite/85 font-light leading-relaxed">
             Refined interiors designed with precision, discretion, and intent.

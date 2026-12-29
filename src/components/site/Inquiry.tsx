@@ -110,7 +110,7 @@ const Inquiry = () => {
             <div>
               <p className="eyebrow mb-2">Studio</p>
               <p className="font-serif text-lg">Latorre Interiors LLC</p>
-              <p className="text-sm text-muted-foreground mt-1">United States</p>
+              <p className="text-sm text-muted-foreground mt-1">Manhattan, New York</p>
             </div>
             <div>
               <p className="eyebrow mb-2">Direct</p>

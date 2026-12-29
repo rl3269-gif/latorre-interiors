@@ -11,7 +11,7 @@ import Footer from "@/components/site/Footer";
 
 const Index = () => {
   useEffect(() => {
-    document.title = "Latorre Interiors LLC — Luxury Interior Architecture & Design, USA";
+    document.title = "Latorre Interiors LLC — Luxury Interior Design, Manhattan, NYC";
 
     const setMeta = (name: string, content: string, attr: "name" | "property" = "name") => {
       let el = document.querySelector(`meta[${attr}="${name}"]`) as HTMLMetaElement | null;
@@ -25,16 +25,16 @@ const Index = () => {
 
     setMeta(
       "description",
-      "Latorre Interiors LLC — a boutique luxury interior architecture and design firm in the USA. High-end residential interiors led by Debora Mussi Bonito Latorre."
+      "Latorre Interiors LLC — a boutique luxury interior design firm in Manhattan, NYC. High-end residential interiors led by Debora Mussi Bonito Latorre."
     );
     setMeta(
       "keywords",
-      "Luxury Interior Designer USA, Interior Architecture Firm, High-end Residential Interiors, boutique design firm, Debora Latorre"
+      "Luxury Interior Designer Manhattan NYC, Interior Design Firm, High-end Residential Interiors, boutique design firm, Debora Latorre"
     );
-    setMeta("og:title", "Latorre Interiors LLC — Interior Architecture & Design", "property");
+    setMeta("og:title", "Latorre Interiors LLC — Interior Design, Manhattan, NYC", "property");
     setMeta(
       "og:description",
-      "Refined interiors designed with precision, discretion, and intent.",
+      "Latorre Interiors LLC — a boutique luxury interior design firm in Manhattan, NYC. High-end residential interiors led by Debora Mussi Bonito Latorre.",
       "property"
     );
     setMeta("og:type", "website", "property");
@@ -61,8 +61,8 @@ const Index = () => {
       "@type": "ProfessionalService",
       name: "Latorre Interiors LLC",
       description:
-        "Boutique luxury interior architecture and design firm based in the United States.",
-      areaServed: "United States",
+        "Boutique luxury interior design firm based in Manhattan, New York.",
+      areaServed: "Manhattan, New York, NY",
       founder: { "@type": "Person", name: "Debora Mussi Bonito Latorre" },
       url: typeof window !== "undefined" ? window.location.origin : undefined,
     });

@@ -9,7 +9,7 @@ const steps = [
   {
     n: "02",
     title: "Concept Development",
-    body: "Architectural intent, spatial composition and material direction presented as a single, coherent vision before any documentation begins.",
+    body: "Design intent, spatial composition and material direction presented as a single, coherent vision before any documentation begins.",
   },
   {
     n: "03",

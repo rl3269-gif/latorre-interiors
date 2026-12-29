@@ -60,12 +60,12 @@ const About = () => {
           </div>
 
           <div className="mt-16">
-            <p className="eyebrow mb-3">Founder &amp; Principal</p>
+            <p className="eyebrow mb-3">Founder &amp; Interior Designer</p>
             <p className="font-serif text-2xl md:text-3xl text-foreground">
               Debora Mussi Bonito Latorre
             </p>
             <p className="mt-4 max-w-xl text-foreground/75 font-light leading-relaxed text-[15px]">
-              Founder &amp; Principal with extensive experience in designing refined
+              Founder and interior designer with extensive experience in designing refined
               residential environments. Trained in architecture at Centro
               Universitário Belas Artes de São Paulo, with over fifteen years of
               project leadership at Studio Denise Reis directing high-end residences
